@@ -11,4 +11,4 @@ To change the creds just edit `/etc/ipmap.env` and then `sudo systemctl restart 
 NOTE: This is debian only as thats what I use. Other Linuxes will come later.
 
 ## Gallery
-![Screenshot](images/screenshot.png)
+![Screenshot](screenshot.png)
