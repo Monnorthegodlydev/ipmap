@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ipmap</title>
+<link rel="stylesheet" href="/style.css">
+<main>
+<h1>ipmap</h1>
+<p>Give any service its own address on your network.</p>
+{{alert}}
+<form class="add" method="post" action="/add">
+<label>Name<input name="name" placeholder="Grafana"></label>
+<label>New IP<input name="ip" placeholder="192.168.1.51" required></label>
+<label>Listen port<input name="port" type="number" value="80" min="1" max="65535" required></label>
+<label>Target<input name="target" placeholder="192.168.1.10:3000" required></label>
+<label>Protocol<select name="proto"><option>tcp</option><option>udp</option></select></label>
+<button>Add mapping</button>
+</form>
+<ul>{{rows}}</ul>
+</main>

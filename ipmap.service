@@ -1,0 +1,13 @@
+[Unit]
+Description=ipmap web UI
+Wants=network-online.target
+After=network-online.target nginx.service
+
+[Service]
+EnvironmentFile=/etc/ipmap.env
+ExecStart=/usr/bin/python3 /opt/ipmap/web.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
